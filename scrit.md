@@ -1,69 +1,126 @@
-create database ArtesaniaColombia;
+drop DATABASE ArtesaniasDeColombia;
+create DATABASE ArtesaniasDeColombia;
 
-USE ArtesaniaColombia;
+USE ArtesaniasDeColombia;
 
-CREATE TABLE Producto
-(
-IdProducto INT primary key,
-Cantidad int,
-Nombre VARCHAR(30),
-Calidad VARCHAR(60),
-Referencia VARCHAR(30)
+
+	CREATE TABLE TipoDeDocumento (
+  IdTipoDeDocumento INT NOT NULL AUTO_INCREMENT,
+  Nombre VARCHAR(255) NOT NULL,
+  Abreviatura VARCHAR(10) NOT NULL,
+  PRIMARY KEY (IdTipoDeDocumento)
 );
 
-CREATE TABLE Insumo
-(
-IdInsumo INT primary key,
-Cantidad int,
-Garantia VARCHAR(30),
-Factura VARCHAR(30)
-);
 
-CREATE TABLE Inventario
+CREATE TABLE Direccion
 (
-IdInventario INT primary key,
-NumeroLote numeric(20),
-Cantidad INT,
-TotalProducto INT
+	IdDireccion INT NOT NULL auto_increment,
+    Localidad VARCHAR(30) NOT NULL,
+    CodigoPostal VARCHAR(10) NOT NULL,
+    Direccion VARCHAR (30) NOT NULL,
+    Barrio VARCHAR (30) NOT NULL,
+    Primary Key(IdDireccion)
 );
 
 CREATE TABLE TipoProducto
 (
-IdTipoProducto INT primary key,
-Id int primary key,
-Nombre varchar(30),
-Marca varchar(20)
-);
-
-CREATE TABLE TipoDocumento
-(
-IdTipoDocumento INT primary key,
-Nombre varchar(30),
-Enlaces varchar(60),
-Propietario varchar(30)
+	IdTipoProducto INT NOT NULL auto_increment,
+    Nombre VARCHAR(30) NOT NULL,
+    Marca VARCHAR(20) NOT NULL,
+    Primary Key(IdTipoProducto)
 );
 
 CREATE TABLE Cliente
 (
-IdCliente INT primary key,
-Telefono numeric(20),
-Dni DATE,
-Correo VARCHAR(30)
+	IdCliente INT NOT NULL auto_increment,
+	Identificacion VARCHAR(30) NOT NULL,
+    Nombre VARCHAR(50) NOT NULL,
+    Apellidos VARCHAR(50) NOT NULL,
+    Correo VARCHAR(50) NOT NULL,
+    Telefono NUMERIC (20) NOT NULL,
+    IdtipoDeDocumento INT NOT NULL , 
+    IdDireccion INT NOT NULL,  
+    Primary Key(IdCliente)
 );
 
-CREATE TABLE Direccion
+CREATE TABLE Inventario
 (
-IdDirecciOn INT primary key,
-Barrio varchar(30),
-Localidad varchar(30),
-CodigoPostal int,
-Direccion varchar(30)
+	IdInventario INT NOT NULL auto_increment,
+    CantidadInsumos INT NOT NULL,
+	NumeroLote  NUMERIC (20) NOT NULL,
+    Primary Key(IdInventario)
 );
 
-create table Factura
+CREATE TABLE Factura
 (
-IdFactura INT primary key,
-Garantia varchar(30),
-Numerofactura varchar(30),
-Nombrecliente varchar(30)
+	IdFactura INT NOT NULL auto_increment,
+    NumeroDeFactura VARCHAR(30) NOT NULL,
+    Garantia VARCHAR(200) NOT NULL,
+    IdCliente INT NOT NULL ,
+	IdProducto INT NOT NULL ,
+    Primary Key(IdFactura)
 );
+
+CREATE TABLE Producto
+(
+	IdProducto INT NOT NULL auto_increment,
+    Calidad VARCHAR(60) NOT NULL,
+	Referencia VARCHAR(30) NOT NULL,
+    Nombre VARCHAR(30) NOT NULL,
+	PrecioProducto DECIMAL(30) NOT NULL,
+	IdInventario INT NOT NULL ,
+    IdTipoProducto INT NOT NULL ,
+    Primary Key(IdProducto)
+);
+
+SET FOREIGN_KEY_CHECKS = 0;
+TRUNCATE TipoDeDocumento;
+TRUNCATE Direccion;
+
+SET FOREIGN_KEY_CHECKS = 1;
+
+/*Inserción de tipos de identificación*/
+insert into TipoDeDocumento (Nombre,Abreviatura) values ('Cédula de Ciudadanía','cc');
+insert into TipoDeDocumento (Nombre,Abreviatura) values ('Tarjeta de identidad','ti');
+insert into TipoDeDocumento (Nombre,Abreviatura) values ('Pasaporte','Past');
+insert into TipoDeDocumento (Nombre,Abreviatura) values ('Cedula de extranjeria','ce');
+
+
+select * from TipoDeDocumento;
+
+/*Inserción de direccion*/
+insert into Direccion (Localidad, CodigoPostal, Barrio, Direccion ) values ('engativa','111031', 'ciudadela', 'diagonal 86  20-10');
+insert into Direccion (Localidad, CodigoPostal, Barrio, Direccion ) values ('chapinero','110211', 'el paraiso', 'calle 57  30-47');
+insert into Direccion (Localidad, CodigoPostal, Barrio, Direccion ) values ('bosa','110711', 'escocia', 'carrea 10b 62-14');
+insert into Direccion (Localidad, CodigoPostal, Barrio, Direccion ) values ('usme','110511', 'doña liliana', 'carrea 5 sur 27-14');
+
+select * from Direccion;
+
+/*Inserción de tipos de productos*/
+insert into TipoProducto (Nombre, Marca ) values ('sombrero vueltiao','el boyaquito');
+insert into TipoProducto (Nombre, Marca ) values ('ruhana','el rolo loco');
+insert into TipoProducto (Nombre, Marca ) values ('bufandas','el paisa care jaa');
+insert into TipoProducto (Nombre, Marca ) values ('alpargatas','deimelo soggg');
+
+select * from TipoProducto;
+
+/*Inserción de tipos de inventario*/
+insert into Inventario (CantidadInsumos, NumeroLote ) values ('20','3059');
+insert into Inventario (CantidadInsumos, NumeroLote ) values ('14','2578');
+insert into Inventario (CantidadInsumos, NumeroLote ) values ('4','4578');
+insert into Inventario (CantidadInsumos, NumeroLote ) values ('47','4785');
+
+select * from Inventario;
+
+/*Inserción de tipos de Factura*/
+insert into Factura (NumeroDeFactura, Garantia) values ('57845','2 ');
+insert into Factura (NumeroDeFactura, Garantia) values ('45785','1 ');
+insert into Factura (NumeroDeFactura, Garantia) values ('65235','1  ');
+insert into Factura (NumeroDeFactura, Garantia) values ('54652','5  ');
+
+select * from Factura;
+
+/*Inserción de tipos de Producto*/
+insert into Producto (Calidad, Referencia, Nombre, PrecioProducto,) values ('1A','245', 'sombrero vueltiao', '50000');
+insert into Producto (Calidad, Referencia, Nombre, PrecioProducto,) values ('1A','246', 'Ruhanas', '120000');
+insert into Producto (Calidad, Referencia, Nombre, PrecioProducto,) values ('1A','248', 'alpargatas', '110000');
