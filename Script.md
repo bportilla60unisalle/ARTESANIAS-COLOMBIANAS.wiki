@@ -125,4 +125,6 @@ insert into Cliente (Nombre,Apellido,TipoDocumento,Correo,Telefono,Dirección) v
 /*Inserción de tipo de Porducto*/
 insert into Producto (Calidad,Referencia,Nombre,Precioproducto) values ('A','1245','Mochilas ','23500','3058198221');
 insert into Producto (Calidad,Referencia,Nombre,Precioproducto) values ('B','5241','Ruanas','45368','30125487');
-insert into Producto (Calidad,Referencia,Nombre,Precioproducto) values ('C','12542','Sombreros','52364','3102554376');
+insert 
+[Script de BD.txt](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/files/11239999/Script.de.BD.txt)
+into Producto (Calidad,Referencia,Nombre,Precioproducto) values ('C','12542','Sombreros','52364','3102554376');
