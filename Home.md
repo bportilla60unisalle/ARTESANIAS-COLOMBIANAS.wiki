@@ -4,4 +4,4 @@
  Yerik Santiago Zapata
  Cristian Felipe Reigoso
 
-![artesanias](https://user-images.githubusercontent.com/125758172/232234587-c3d1446d-a8c6-4bc1-a89c-0201e1f4954d.jpg)
+![ARTESANIAS  COM](https://user-images.githubusercontent.com/125758172/232235134-2c002e6a-aba4-467a-a127-e9f3a2db24d3.png)
