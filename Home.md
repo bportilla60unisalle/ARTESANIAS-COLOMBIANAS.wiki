@@ -1,8 +1,8 @@
-# PROYECTO ESTUDIANTES
+# PROYECTO ARTESANIAS -COLOMBIA
 
 | Nombre | Asignatura |
 | ------ | -------------------- |
-|Proyecto del Profesor| Bases de Datos|
+|VEGA RUIZ MIGUEL ANGEL| Bases de Datos|
 
 ## Conformación
 
