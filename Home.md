@@ -14,10 +14,7 @@
 |PORTILLA OROZCO  |BRAYAN|bportilla60@unisalle.edu.co|https://github.com/mvegaruniandes|
 
 
-![javier-trueba-iQPr1XkF5F0-unsplash](https://github.com/mivegaunisalle/Estudiantes/assets/125758056/6e5a1f6e-f716-4090-9dfe-c956c6447ee2)
 
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758172/de6dc884-5feb-4837-bf6e-51e492b3030d)
 
-- Reportes
-
-- Documentos
 
