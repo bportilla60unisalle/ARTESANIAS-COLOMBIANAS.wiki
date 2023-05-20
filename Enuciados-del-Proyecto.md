@@ -30,7 +30,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|4. ¿Cuál fue el producto que menos se vendió en el mes de Junio?         | : <br> - Nombre del Cliente <br> - Producto <br> - Precio|
+|4. ¿Cuál fue el producto que menos se vendió en el mes de Junio?         | <br> : - Producto <br> - Precio|
 
 # Quinto enunciado
 
