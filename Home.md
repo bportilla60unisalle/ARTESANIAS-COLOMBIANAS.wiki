@@ -1,4 +1,4 @@
-# PROYECTO ARTESANIAS -COLOMBIA
+# PROYECTO ARTESANIAS - COLOMBIA
 
 | Nombre | Asignatura |
 | ------ | -------------------- |
