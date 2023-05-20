@@ -1,7 +1,19 @@
- BIENVENIDO A  ARTESANIAS DE COLOMBIA<br>
- Brayan Portilla
- Karol Daniela Cardona
- Yerik Santiago Zapata
- Cristian Felipe Raigoso
+# PROYECTO ESTUDIANTES
 
-![ARTESANIAS  COM](https://user-images.githubusercontent.com/125758172/232235134-2c002e6a-aba4-467a-a127-e9f3a2db24d3.png)
+| Nombre | Asignatura |
+| ------ | -------------------- |
+|Proyecto del Profesor| Bases de Datos|
+
+## Conformación
+
+| Apellidos | Nombres | Correo @uniandes | Usuario de GitHub | 
+| --------- | ------- | ---------------- | ----------------- | 
+|VEGA RUIZ|MIGUEL ANGEL|m.vegar@uniandes.edu.co|https://github.com/mvegaruniandes|  
+
+![javier-trueba-iQPr1XkF5F0-unsplash](https://github.com/mivegaunisalle/Estudiantes/assets/125758056/6e5a1f6e-f716-4090-9dfe-c956c6447ee2)
+
+
+- Reportes
+
+- Documentos
+
