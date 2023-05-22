@@ -6,7 +6,7 @@
 
 ## Conformación
 
-| Apellidos | Nombres | Correo @uniandes | Usuario de GitHub | 
+| Apellidos | Nombres | Correo @unisalle | Usuario de GitHub | 
 | --------- | ------- | ---------------- | ----------------- | 
 |CARDONA CASTAÑEDA|KAROL DANIELA|kcardona20@unisalle.edu.co|https://github.com/mvegaruniandes|  
 |RAIGOSO RUIZ|CRISTIAN FELIPE|craigoso52@unisalle.edu.co|https://github.com/mvegaruniandes|  
