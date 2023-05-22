@@ -81,13 +81,13 @@ SET FOREIGN_KEY_CHECKS = 0; TRUNCATE TipoDeDocumento; TRUNCATE Direccion;
 
 SET FOREIGN_KEY_CHECKS = 1;
 
-/*TipoDeDocumento*/
+
 insert into TipoDeDocumento (Nombre,Abreviatura) values ('Cédula de Ciudadanía','cc'); 
 insert into TipoDeDocumento (Nombre,Abreviatura) values ('Tarjeta de identidad','ti'); 
 insert into TipoDeDocumento (Nombre,Abreviatura) values ('Pasaporte','Past'); 
 insert into TipoDeDocumento (Nombre,Abreviatura) values ('Cedula de extranjeria','ce');
 
-/*Direccion*/
+
 insert into Direccion (Localidad, CodigoPostal, Barrio, Direccion ) 
 values ('Engativa','111031', 'Ciudadela', 'diagonal 86 20-10'); 
 insert into Direccion (Localidad, CodigoPostal, Barrio, Direccion )
@@ -97,19 +97,19 @@ values ('Bosa','110711', 'Escocia', 'carrea 10b 62-14');
 insert into Direccion (Localidad, CodigoPostal, Barrio, Direccion ) 
 values ('Usme','110511', 'Doña liliana', 'carrea 5 sur 27-14');
 
-/*TipoProducto*/
+
 insert into TipoProducto (Nombre, Marca ) values ('Sombrero','El boyaquito'); 
 insert into TipoProducto (Nombre, Marca ) values ('Ruhana','El rolo'); 
 insert into TipoProducto (Nombre, Marca ) values ('Bufandas','El paisa'); 
 insert into TipoProducto (Nombre, Marca ) values ('Alpargatas','Valencia');
 
-/*Inventario*/
+
 insert into Inventario (CantidadInsumos, NumeroLote ) values ('20','3059'); 
 insert into Inventario (CantidadInsumos, NumeroLote ) values ('14','2578'); 
 insert into Inventario (CantidadInsumos, NumeroLote ) values ('4','4578'); 
 insert into Inventario (CantidadInsumos, NumeroLote ) values ('47','4785');
 
-/*Cliente*/
+
 INSERT INTO `artesaniasdecolombia`.`Cliente` (`IdCliente`, `Identificacion`, `Nombre`, `Apellidos`, `Correo`, `Telefono`, `IdtipoDeDocumento`, `IdDireccion`) VALUES ('01', '1001315155', 'Cristian', 'Raigoso', 'craigoso@gmail.com', '3208279131', '1', '1');
 INSERT INTO `artesaniasdecolombia`.`Cliente` (`IdCliente`, `Identificacion`, `Nombre`, `Apellidos`, `Correo`, `Telefono`, `IdtipoDeDocumento`, `IdDireccion`) VALUES ('2', '1192743252', 'Ana', 'Gomez', 'agomez@gmail.com', '3058198221', '1', '4');
 INSERT INTO `artesaniasdecolombia`.`Cliente` (`IdCliente`, `Identificacion`, `Nombre`, `Apellidos`, `Correo`, `Telefono`, `IdtipoDeDocumento`, `IdDireccion`) VALUES ('3', '51738059', 'Sofia', 'Ramirez', 'sramirez@gmail.com', '3204081438', '4', '1');
@@ -121,7 +121,7 @@ INSERT INTO `artesaniasdecolombia`.`Cliente` (`IdCliente`, `Identificacion`, `No
 INSERT INTO `artesaniasdecolombia`.`Cliente` (`IdCliente`, `Identificacion`, `Nombre`, `Apellidos`, `Correo`, `Telefono`, `IdtipoDeDocumento`, `IdDireccion`) VALUES ('9', '1000894752', 'Maria', 'Castro', 'mcastro@gmail.com', '3185479356', '1', '3');
 INSERT INTO `artesaniasdecolombia`.`Cliente` (`IdCliente`, `Identificacion`, `Nombre`, `Apellidos`, `Correo`, `Telefono`, `IdtipoDeDocumento`, `IdDireccion`) VALUES ('10', '1008364722', 'Mariana', 'Gutierrez', 'mgutierrez@gmail.com', '3204503690', '2', '4');
 
-/*Producto*/
+
 INSERT INTO `artesaniasdecolombia`.`Producto` (`IdProducto`, `Calidad`, `Referencia`, `Nombre`, `PrecioProducto`, `IdInventario`, `IdTipoProducto`) VALUES ('1', 'A1', '0001', 'Sombrero', '80000', '1', '1');
 INSERT INTO `artesaniasdecolombia`.`Producto` (`IdProducto`, `Calidad`, `Referencia`, `Nombre`, `PrecioProducto`, `IdInventario`, `IdTipoProducto`) VALUES ('2', 'A1', '0002', 'Sombrero', '50000', '1', '1');
 INSERT INTO `artesaniasdecolombia`.`Producto` (`IdProducto`, `Calidad`, `Referencia`, `Nombre`, `PrecioProducto`, `IdInventario`, `IdTipoProducto`) VALUES ('3', 'A1', '0003', 'Sombrero', '90000', '1', '1');
@@ -129,7 +129,8 @@ INSERT INTO `artesaniasdecolombia`.`Producto` (`IdProducto`, `Calidad`, `Referen
 INSERT INTO `artesaniasdecolombia`.`Producto` (`IdProducto`, `Calidad`, `Referencia`, `Nombre`, `PrecioProducto`, `IdInventario`, `IdTipoProducto`) VALUES ('5', 'A1', '0005', 'Ruhana', '60000', '4', '2');
 INSERT INTO `artesaniasdecolombia`.`Producto` (`IdProducto`, `Calidad`, `Referencia`, `Nombre`, `PrecioProducto`, `IdInventario`, `IdTipoProducto`) VALUES ('6', 'A1', '0006', 'Bufanda', '10000', '2', '3');
 
-/*Factura*/
+
+
 INSERT INTO `artesaniasdecolombia`.`Factura` (`IdFactura`, `NumeroDeFactura`, `Garantia`, `IdCliente`, `IdProducto`) VALUES ('1', '001', '2 Meses', '5', '4');
 INSERT INTO `artesaniasdecolombia`.`Factura` (`IdFactura`, `NumeroDeFactura`, `Garantia`, `IdCliente`, `IdProducto`) VALUES ('2', '002', '4 Meses', '2', '1');
 INSERT INTO `artesaniasdecolombia`.`Factura` (`IdFactura`, `NumeroDeFactura`, `Garantia`, `IdCliente`, `IdProducto`) VALUES ('3', '003', '1 Mes', '10', '6');
