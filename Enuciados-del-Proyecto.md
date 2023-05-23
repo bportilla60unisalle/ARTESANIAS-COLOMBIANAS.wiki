@@ -56,20 +56,21 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|4. ¿cuales son las localidades que se venden los productos y  cual es el numero de ventas por cada una ?       | <br> : - Producto <br> - Precio|
+|4. ¿cuales son las localidades  con mas ventas y  cual es el numero de ventas por cada una ?       |se realiza la consulta por la calidad identificando el numero de ventas por cada una de ellas|
 
-# Quinto enunciado
+
 
 # Consulta
-
-![]()
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/b95d7b92-feef-4d78-b3c3-e4a3c8fc938b)
 
 
 # Resultado
 
-![]()
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/826fe9fb-2476-4487-bdd3-9c3890a47c7c)
 
 
+
+# Quinto enunciado
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
 |5.	¿quiero el listado del todos los productos ?         | Se presentará el listado de los clientes para venta de productos de colección: <br> - Nombre del Cliente <br> - Producto <br> - Precio|
