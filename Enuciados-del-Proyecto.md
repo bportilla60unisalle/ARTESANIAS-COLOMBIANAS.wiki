@@ -6,13 +6,14 @@
 
 # Consulta
 
-![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/ce6aee5e-c338-475f-8b42-9e9735070a7f)
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/04181b05-d6f1-4222-9794-ef75205b24fa)
+
 
 
 
 # Resultado
 
-![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/5a019ca0-d854-4db9-a9a0-ea5b06981ca6)
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/dea846a8-8829-450e-8ec3-8e39b0049205)
 
 
 
