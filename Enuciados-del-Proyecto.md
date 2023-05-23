@@ -2,7 +2,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------
-|1.	¿ cuales el la totalidad de clientes ?     | Se presentará el promedio de los clientes activos en Bogotá | 
+|1.	¿ cuales el la totalidad de clientes ?     | Se presentará el promedio de los clientes activos  en artesanías de Colombia  | 
 
 # Consulta
 
