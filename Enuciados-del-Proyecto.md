@@ -11,7 +11,7 @@
 
 # Resultado
 
-![image](https://github.com/mivegaunisalle/Estudiantes/assets/125758056/c1b41830-33eb-4b44-aaca-e442acd1c6e7)
+![]()
 
 
 # Segundo enunciado
