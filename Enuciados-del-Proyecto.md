@@ -1,8 +1,8 @@
 # Primer enunciado
 
 |Titulo          |Descripción                        |
-|-------------------------|-------------------------------|
-|1.	¿Cuál es el promedio de clientes en Bogotá?                   | Se presentará el promedio de los clientes activos en Bogotá 
+|-------------------------|-------------------------------
+|1.	¿ cuales el la totalidad de clientes ?     | Se presentará el promedio de los clientes activos en Bogotá | 
 
 # Consulta
 
