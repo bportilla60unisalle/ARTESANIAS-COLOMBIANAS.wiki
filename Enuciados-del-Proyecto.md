@@ -2,7 +2,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------
-|1.	¿ cuales el la totalidad de clientes ?     | Se presentará el promedio de los clientes activos  en artesanías de Colombia  | 
+|1.	¿  cual es el número de clientes por localidad ?     | Se presentará el  numero  de los clientes activos  según localidad   | 
 
 # Consulta
 
@@ -23,7 +23,8 @@
 
 # Consulta
 
-![]()
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/74115cc0-2cd2-4fe6-9dc2-7f7da06a071c)
+
 
 
 # Resultado
