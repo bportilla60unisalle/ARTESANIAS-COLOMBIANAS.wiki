@@ -15,6 +15,7 @@
 
 
 
-![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758172/de6dc884-5feb-4837-bf6e-51e492b3030d)
+![imagen artesanias de colombia](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/a4a3addd-36b7-431f-8ef0-bca2f25c603d)
+
 
 
