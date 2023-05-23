@@ -10,7 +10,7 @@
 | --------- | ------- | ---------------- | ----------------- | 
 |CARDONA CASTAÑEDA|KAROL DANIELA|kcardona20@unisalle.edu.co|https://github.com/|  
 |RAIGOSO RUIZ|CRISTIAN FELIPE|craigoso52@unisalle.edu.co|https://github.com/ChifRay1704|  
-|ZAPATA GUTIERREZ |YERIK SANTIAGO|yzapata85@unisalle.edu.co|https://github.com/mvegaruniandes|
+|ZAPATA GUTIERREZ |YERIK SANTIAGO|yzapata85@unisalle.edu.co|https://github.com/YERIKZAPATA85|
 |PORTILLA OROZCO  |BRAYAN|bportilla60@unisalle.edu.co|https://github.com/mvegaruniandes|
 
 
