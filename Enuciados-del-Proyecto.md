@@ -6,7 +6,7 @@
 
 # Consulta
 
-![image](https://github.com/mivegaunisalle/Estudiantes/assets/125758056/cbc208e7-46e6-45f3-b025-12404a471699)
+![]()
 
 
 # Resultado
