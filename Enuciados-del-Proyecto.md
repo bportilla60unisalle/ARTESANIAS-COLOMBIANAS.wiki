@@ -74,17 +74,19 @@
 # Quinto enunciado
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|5.	¿quiero el listado del todos los productos ?         | Se presentará el listado de los clientes para venta de productos de colección: <br> - Nombre del Cliente <br> - Producto <br> - Precio|
+|5.	¿cuales son los clientes  que mas compraron y que valor tiene cada uno ?         | Se presentará el listado de los clientes con mas compras en una tabla con : <br> - IdClientes <br> - identificacion <br> - Nombre <br> - apellidos <br> - correo <br>  - telefono <br> - numero de compras <br> - valor comprado <br> -|
 
 
 # Consulta
 
-![]()
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/f0454e8b-dfa2-4475-b8c1-1105350de017)
+
 
 
 # Resultado
 
-![]()
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/07436c98-99f8-4a09-b3a3-724e75464611)
+
 
 
 
