@@ -38,17 +38,18 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|3.  ¿Cuánto es el máximo de clientes recibidos en el mes de Diciembre?                  | se presentara el máximo de clientes que se obtuvieron en diciembre : <br> - Nombre del Cliente <br> - Producto <br> - Precio|
+|3.  ¿ cual es el producto mas vendido en el año 2023?                  | se presentara el numero de ventas por producto  : <br> - numero de ventas <br> - nombre del producto |
 
 
 # Consulta
 
-![]()
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/cc3538e2-357e-45a4-98da-6952a1fdc692)
 
 
 # Resultado
 
-![]()
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/cca546c7-9fb4-438f-a2ca-3ef52b80cc75)
+
 
 # Cuarto enunciado
 
