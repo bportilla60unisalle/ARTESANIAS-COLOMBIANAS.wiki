@@ -20,18 +20,19 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|2.	¿Cuál es la suma total de la facturación del año?                 |se presentara el listado de las facturas  y la sumatoria  total : <br> - Nombre del Cliente <br> - numero de factura  <br> - valor |
+|2.	¿cual es el numero de ventas por año ?                 |se presentara el listado  de  total de ventas por cada año   |
 
 
 # Consulta
 
-
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/3034d12e-1126-49dd-a81d-ffd938170614)
 
 
 
 # Resultado
 
-![]()
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/af93e119-f481-4f2d-839b-1fb06ebdd0ee)
+
 
 # Tercer enunciado
 
