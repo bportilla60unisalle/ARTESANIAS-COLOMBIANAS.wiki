@@ -56,7 +56,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|4. ¿Cuál fue el producto que menos se vendió en el mes de Junio?         | <br> : - Producto <br> - Precio|
+|4. ¿cuales son las localidades que se venden los productos y  cual es el numero de ventas por cada una ?       | <br> : - Producto <br> - Precio|
 
 # Quinto enunciado
 
