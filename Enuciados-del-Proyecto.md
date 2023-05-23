@@ -6,12 +6,14 @@
 
 # Consulta
 
-![]()
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/ce6aee5e-c338-475f-8b42-9e9735070a7f)
+
 
 
 # Resultado
 
-![]()
+![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/5a019ca0-d854-4db9-a9a0-ea5b06981ca6)
+
 
 
 # Segundo enunciado
@@ -23,7 +25,7 @@
 
 # Consulta
 
-![image](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/74115cc0-2cd2-4fe6-9dc2-7f7da06a071c)
+
 
 
 
