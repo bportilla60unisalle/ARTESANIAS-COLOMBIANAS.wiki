@@ -1,5 +1,6 @@
 # Modelo Entidad Relacional 
 
-![MODELO RELACIONAL  - Página 1](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/2fd74ce8-0aeb-4bc0-85a8-5170c80ed21e)
+!
+![MODELO RELACIONAL  - corregido](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/a0d8787f-4ee8-472f-b439-48ed8857473e)
 
 
