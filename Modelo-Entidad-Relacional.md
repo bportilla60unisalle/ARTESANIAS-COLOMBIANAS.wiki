@@ -1,3 +1,5 @@
 # Modelo Entidad Relacional 
 
-![thumbnail_trabajo proyecto](https://user-images.githubusercontent.com/125758172/224506505-f61a21d9-d6c9-440f-9e12-bde4b3712796.png)
+![MODELO RELACIONAL  - Página 1](https://github.com/bportilla60unisalle/ARTESANIAS-COLOMBIANAS/assets/125758163/2fd74ce8-0aeb-4bc0-85a8-5170c80ed21e)
+
+
